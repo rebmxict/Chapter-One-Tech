@@ -1,0 +1,61 @@
+// app/index.styles.ts
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: "#F9FAFB", padding: 16 },
+  title: {
+    fontSize: 28,
+    fontWeight: "700",
+    marginBottom: 12,
+    textAlign: "center",
+    color: "#111827",
+  },
+  inputRow: { flexDirection: "row", marginBottom: 12 },
+  input: {
+    flex: 1,
+    backgroundColor: "#fff",
+    padding: 10,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#E5E7EB",
+    marginRight: 8,
+    fontSize: 16,
+  },
+  addButton: {
+    backgroundColor: "#2563EB",
+    paddingHorizontal: 14,
+    justifyContent: "center",
+    borderRadius: 8,
+  },
+  addButtonText: { color: "#fff", fontWeight: "600" },
+  taskRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#fff",
+    padding: 12,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#E5E7EB",
+    marginBottom: 8,
+  },
+  checkbox: {
+    width: 28,
+    height: 28,
+    borderWidth: 1,
+    borderColor: "#D1D5DB",
+    borderRadius: 6,
+    justifyContent: "center",
+    alignItems: "center",
+    marginRight: 10,
+  },
+  checkboxDone: { backgroundColor: "#10B98133", borderColor: "#10B981" },
+  checkboxText: { fontSize: 16, color: "#065F46", fontWeight: "700" },
+  taskText: { fontSize: 16, color: "#111827" },
+  taskTextCompleted: {
+    textDecorationLine: "line-through",
+    color: "#6B7280",
+    opacity: 0.8,
+  },
+  deleteButton: { color: "#EF4444", fontWeight: "600", marginLeft: 12 },
+  empty: { textAlign: "center", color: "#9CA3AF", marginTop: 40 },
+});
